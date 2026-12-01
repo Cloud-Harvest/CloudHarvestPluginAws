@@ -9,7 +9,7 @@ classifiers = [
     "Intended Audience :: System Administrators",
 ]
 dependencies = [
-    "CloudHarvestCoreTasks @ git+https://github.com/Cloud-Harvest/CloudHarvestCoreTasks.git@0.10.0",
+    "CloudHarvestCoreTasks @ git+https://github.com/Cloud-Harvest/CloudHarvestCoreTasks.git@0.10.1",
     "cmd2",
     "configparser",
     "Flask",
