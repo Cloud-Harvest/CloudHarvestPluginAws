@@ -1,1 +1,45 @@
-CloudHarvestPluginAws/pyproject.toml
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+authors = [ { name = "Cloud Harvest" } ]
+classifiers = [
+    "Programming Language :: Python :: 3.13",
+    "Intended Audience :: System Administrators",
+]
+dependencies = [
+    "CloudHarvestCoreTasks @ git+https://github.com/Cloud-Harvest/CloudHarvestCoreTasks.git@0.10.1",
+    "cmd2",
+    "configparser",
+    "Flask",
+    "PyYAML",
+    "boto3",
+    "botocore",
+    "flatten-json",
+    "pexpect",
+    "pymongo",
+    "pytest",
+    "requests",
+    "rich",
+    "rich-argparse",
+    "setuptools"
+]
+description = "This is the AWS Plugin for CloudHarvest."
+license = { file = "LICENSE" }
+name = "CloudHarvestPluginAws"
+readme = "README.md"
+requires-python = ">=3.13"
+version = "0.7.0"
+
+[project.urls]
+homepage = "https://github.com/Cloud-Harvest/CloudHarvestPluginAws"
+
+[tool.hatch.metadata]
+allow-direct-references = true
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/CloudHarvestPluginAws"]
+
+[tool.hatch.build.targets.sdist]
+only-include = ["src/CloudHarvestPluginAws", "README.md", "LICENSE"]
