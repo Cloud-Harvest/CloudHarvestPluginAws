@@ -47,6 +47,9 @@ harvest:
             mode: append
             include:
               DBInstanceArn: item.DBInstanceArn
+          # This task is marked as safe because some instances may not have log files which may return an error from
+          # the AWS API. We want to continue processing other instances even if this task fails for one instance.
+          safe: true
 
       - dataset:  &merge_log_files
           name: Merge Log Files
